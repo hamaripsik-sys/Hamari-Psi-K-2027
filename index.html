@@ -247,7 +247,13 @@ footer{background:var(--night);color:#D8D0F0;padding:48px 0;font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
 .foot-logos{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .foot-logos img{width:48px;height:48px;border-radius:50%;background:#fff}
-.host{display:flex;align-items:center;gap:14px;margin-top:36px}
+.hosts{display:flex;flex-wrap:wrap;gap:18px 36px;margin-top:36px}
+.host{display:flex;align-items:center;gap:14px}
+.host img.psik{object-fit:contain;padding:6px 10px;border-radius:14px;width:auto}
+.assoc{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:40px;padding-top:32px;border-top:1px solid #E0D8F0}
+.assoc-label{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.assoc-logo{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.assoc-logo img{height:110px;width:auto}
 .host img{width:64px;height:64px;border-radius:50%;background:#fff;padding:3px;flex:none}
 .host span{font-size:15px;line-height:1.35;color:#E8E2FA;max-width:300px}
 .host small{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pale);margin-bottom:2px}
@@ -320,9 +326,15 @@ footer a:hover{color:var(--accent)}
         <a class="btn btn-primary" href="#register">Register &amp; submit an abstract</a>
         <a class="btn btn-ghost" href="#themes">Explore the themes</a>
       </div>
-      <div class="host">
-        <img src="iiserb-logo.png" alt="IISER Bhopal logo">
-        <span><small>Hosted by</small>Indian Institute of Science Education and Research Bhopal</span>
+      <div class="hosts">
+        <div class="host">
+          <img src="iiserb-logo.png" alt="IISER Bhopal logo">
+          <span><small>Hosted by</small>Indian Institute of Science Education and Research Bhopal</span>
+        </div>
+        <div class="host">
+          <img class="psik" src="psik-network.png" alt="Psi-k Network logo">
+          <span><small>In association with</small>Psi-k Network</span>
+        </div>
       </div>
     </div>
     <div class="logo-wrap"><img src="logo.png" alt="Hamari Psi-k, IISER Bhopal logo"></div>
@@ -349,7 +361,7 @@ footer a:hover{color:var(--accent)}
       </ol>
     </div>
     <div class="body">
-      <p><strong>HAMARI Psi-k 2027</strong> is an international conference and the third edition of the biennial Indian Psi-k series. It brings researchers from India and around the world together at IISER Bhopal for invited talks, contributed talks, poster sessions and focused scientific discussions.</p>
+      <p><strong>HAMARI Psi-k 2027</strong> is an international conference, organised in association with the <a href="https://psi-k.net/">Psi-k Network</a>, and the third edition of the biennial Indian Psi-k series. It brings researchers from India and around the world together at IISER Bhopal for invited talks, contributed talks, poster sessions and focused scientific discussions.</p>
       <p>The series began with <strong>NAMMA Psi-k</strong>, held in Bengaluru in 2023 and hosted by JNCASR and IISc in partnership with the European Psi-k network. It was the first meeting to bring together nearly the entire Indian electronic-structure community. The second edition, <strong>AAPALI Psi-k</strong>, followed at IISER Pune from 19–21 May 2025. Each meeting is named for the word “ours” in the local language: <em>namma</em> in Kannada, <em>aapali</em> in Marathi and now <em>hamari</em> in Hindi.</p>
       <p>The Indian electronic-structure community keeps growing, yet prominent international forums are not equally accessible to everyone. HAMARI Psi-k (<span lang="hi" style="font-family:'Noto Sans Devanagari',sans-serif">हमारी</span>) builds that exchange within India and keeps it open to scholars across the region.</p>
       <ul class="aims">
@@ -634,12 +646,16 @@ footer a:hover{color:var(--accent)}
       <li><img src="inst-iisc.png" alt="IISc Bengaluru logo"><span>IISc Bengaluru</span></li>
       <li><img src="inst-iitg.png" alt="IIT Guwahati logo"><span>IIT Guwahati</span></li>
     </ul>
+    <div class="assoc">
+      <span class="assoc-label">In association with</span>
+      <a class="assoc-logo" href="https://psi-k.net/"><img src="psik-network.png" alt="Psi-k Network logo"><span>Psi-k Network</span></a>
+    </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span class="foot-logos"><img src="logo.png" alt="Hamari Psi-k logo"><img src="iiserb-logo.png" alt="IISER Bhopal logo"><span><strong style="color:#fff">HAMARI Psi-k 2027</strong> · 21–24 July 2027 · IISER Bhopal, India</span></span>
+    <span class="foot-logos"><img src="logo.png" alt="Hamari Psi-k logo"><img src="iiserb-logo.png" alt="IISER Bhopal logo"><span><strong style="color:#fff">HAMARI Psi-k 2027</strong> · 21–24 July 2027 · IISER Bhopal, India · In association with the Psi-k Network</span></span>
     <span>Contact: <a href="mailto:hamaripsik2027@iiserb.ac.in">hamaripsik2027@iiserb.ac.in</a></span>
   </div>
 </footer>
